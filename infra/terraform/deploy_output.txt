@@ -1,0 +1,6 @@
+artifact_repository = "asia-south1-docker.pkg.dev/cross-exam-551/crossexam"
+cluster_name = "crossexam-gke"
+documents_bucket = "cross-exam-551-crossexam-documents"
+get_credentials = "gcloud container clusters get-credentials crossexam-gke --region asia-south1 --project cross-exam-551"
+github_deployer_service_account = "crossexam-deployer@cross-exam-551.iam.gserviceaccount.com"
+github_wif_provider = "projects/611724317870/locations/global/workloadIdentityPools/github/providers/github-oidc"
